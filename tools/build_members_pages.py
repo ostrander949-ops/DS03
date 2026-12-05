@@ -79,9 +79,8 @@ def page(slug, title, desc, body, faq, scripts):
 
 # --------------------------------------------------------------------------------------------- Guardian Angel Card
 page('guardian-angel-card.html',
-     'Guardian Angel Card: Your Angel, Sigil and Prayer, Ready to Print — Discovery Science',
-     'Find your guardian angel among the 72 angels from your birth date and see a free preview. Unlock a print-ready card '
-     'and a phone wallpaper with your name sigil and a short prayer, made instantly in your browser.',
+     'Guardian Angel Card: Your Angel, Sigil and Prayer',
+     'Your guardian angel among the 72, your name sigil and a short prayer on a print-ready card and phone wallpaper. Free preview.',
      '''<header class="lhero"><div class="wrap"><div class="eyebrow">Guardian Angel Card · instant</div>
 <h1>Your guardian angel, <em>on a card.</em></h1>
 <p class="lead">Your angel among the 72, your name traced as a sigil on your planet’s magic square, and a short prayer in the old form.
@@ -128,9 +127,8 @@ See it free, then download a print-ready card and a matching phone wallpaper.</p
 
 # --------------------------------------------------------------------------------------------- Ritual Room
 page('ritual-room.html',
-     'The Ritual Room: Guided Angel Rites in Your Browser, on Mac, PC or Phone — Discovery Science',
-     'Guided invocation rites for the seven planetary angels, your birth angel and the First Enochian Key, with binaural sound, '
-     'bells, paced breathing and your angel’s sigil drawn as you pray. Works in any browser. The angel of this hour is free.',
+     'The Ritual Room: Guided Angel Prayer in Your Browser',
+     'Guided angel prayer on Mac, PC or phone: sound tuned to the planet, paced breathing and the angel’s sigil drawn as you pray. The hour’s rite is free.',
      '''<header class="lhero"><div class="wrap"><div class="eyebrow">The Ritual Room · works on Mac, PC and phone</div>
 <h1>Guided rites, <em>in your browser.</em></h1>
 <p class="lead">Each rite follows the old pattern: settle and breathe, call the angel by name while its sigil is drawn on the planet’s square,

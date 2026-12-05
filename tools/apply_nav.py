@@ -17,33 +17,35 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 NAV = [  # (href, label, key)
-    ('/google-play.html', 'Apps', 'play'),
+    ('/ritual-room.html', 'Pray', 'pray'),
     ('/angels.html', 'Angels', 'angels'),
     ('/angel-of-the-hour.html', 'Angel of the Hour', 'angelhour'),
     ('/planetary-hour-now.html', 'Planetary Hours', 'hours'),
-    ('/archive.html', 'Archive', 'archive'),
-    ('/library.html', 'Library', 'library'),
+    ('/google-play.html', 'Apps', 'play'),
+    ('/archive.html', 'Learn', 'archive'),
     ('/shop.html', 'Shop', 'shop'),
 ]
 # which pages count as "inside" each menu item, for highlighting
 SECTION = {
     'play': ['google-play.html', 'coming-soon.html', 'new.html', 'catalog.html', 'apps.html', 'almanac.html', 'app/'],
-    'angels': ['angels.html', 'seven-angels.html'],
+    'pray': ['ritual-room.html'],
+    'angels': ['angels.html', 'seven-angels.html', 'birth-angel.html', 'guardian-angel-card.html'],
     'angelhour': ['angel-of-the-hour.html'],
     'hours': ['planetary-hour-now.html', 'planetary-hours.html'],
-    'archive': ['archive.html'],
-    'library': ['library.html'],
+    'archive': ['archive.html', 'library.html', 'entrainment.html'],
     'shop': ['shop.html', 'gifts/'],
 }
 FOOTER = [
+    ('Pray and find your angel', [('/ritual-room.html', 'The Ritual Room'), ('/birth-angel.html', 'Find your birth angel'),
+                                  ('/guardian-angel-card.html', 'Guardian Angel Card'), ('/angel-of-the-hour.html', 'Angel of the Hour'),
+                                  ('/planetary-hour-now.html', 'Planetary Hour Now'), ('/planetary-hours.html', 'Planetary hours guide'),
+                                  ('/angels.html', 'The Angelic Hall'), ('/seven-angels.html', 'The Seven Angels')]),
     ('Apps', [('/google-play.html', 'All apps on Google Play'), ('/coming-soon.html', 'New and coming soon'),
-              ('/new.html', 'Apps by tradition'), ('/catalog.html', 'The full catalogue'), ('/angels.html', 'The Angelic Hall'),
-              ('/seven-angels.html', 'The Seven Angels'), ('/almanac.html', 'The Almanac'),
+              ('/new.html', 'Apps by tradition'), ('/catalog.html', 'The full catalogue'), ('/almanac.html', 'The Almanac'),
+              ('/neuro.html', 'Live EEG editions'), ('/obe.html', 'OBE Induction'), ('/oracle.html', 'ORACLE'),
               ('https://apps.apple.com/us/developer/montgomery-ostrander/id6804113840', 'On the App Store')]),
-    ('Live tools and study', [('/angel-of-the-hour.html', 'Angel of the Hour'), ('/planetary-hour-now.html', 'Planetary Hour Now'),
-                              ('/planetary-hours.html', 'Planetary hours guide'), ('/archive.html', 'The Archive'),
-                              ('/library.html', 'Library of sources'), ('/entrainment.html', 'Research: entrainment'),
-                              ('/neuro.html', 'Live EEG editions'), ('/obe.html', 'OBE Induction'), ('/oracle.html', 'ORACLE')]),
+    ('Learn', [('/archive.html', 'The Archive'), ('/library.html', 'Library of sources'), ('/entrainment.html', 'Research: entrainment'),
+               ('/newsletter.html', 'The Sunday newsletter')]),
     ('More', [('/shop.html', 'Shop'), ('/gifts/', 'Gift guides'), ('/links/', 'Links'), ('/privacy.html', 'Privacy'),
               ('mailto:montgomery@discovery-science.com', 'Contact')]),
 ]
@@ -123,3 +125,14 @@ for d, dirs, files in os.walk(ROOT):
             changed += 1
             open(os.path.join(ROOT, rel), 'w', encoding='utf-8').write(s)
 print('pages updated:', changed)
+
+# ------------------------------------------------------------------ pages with their own styled <nav class="dsn"> (the Archive)
+for rel in ['archive.html']:
+    p = os.path.join(ROOT, rel)
+    s0 = s = open(p, encoding='utf-8').read()
+    active = key_for(rel)
+    items = ''.join(f'<li><a href="{h}"' + (' class="on" aria-current="page"' if k == active else '') + f'>{e(l)}</a></li>' for h, l, k in NAV)
+    s = re.sub(r'(<nav class="dsn"><div class="wrap"><a class="brand" href="/">Discovery Science</a>)<ul>.*?</ul>', lambda m: m.group(1) + '<ul>' + items + '</ul>', s, count=1, flags=re.S)
+    if s != s0:
+        open(p, 'w', encoding='utf-8').write(s)
+        print('menu updated on', rel)
