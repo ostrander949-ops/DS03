@@ -152,7 +152,7 @@ FAQ = [
     ('Which angel rules today?', 'In the Heptameron each day has an angel: Michael on Sunday, Gabriel on Monday, Samael on Tuesday, Raphael on Wednesday, Sachiel on Thursday, Anael on Friday and Cassiel on Saturday.'),
     ('When does the angel of the day rule the hour too?', 'In the first and eighth hours of the day and the third and tenth hours of the night, the planet of the hour is the planet of the day. These are the hours the Ars Paulina names for its observances on Sunday, Monday, Wednesday and Saturday.'),
     ('Is my location sent anywhere?', 'No. Sunrise, sunset, the hours and the positions of the planets are calculated in your browser.'),
-    ('Is the artwork historical?', 'No. The painted portraits are modern devotional artwork made for Discovery Science with an AI image generator (Canva), from descriptions taken from the old texts: the colours and bodies the Sworn Book of Honorius gives each planet’s angels and the emblems in Agrippa’s Fourth Book. The frames and seals are drawn in code. The names, hours, numbers and texts come from the sources cited.'),
+    ('Is the artwork historical?', 'No. The painted portraits are modern devotional artwork made for Discovery Science from descriptions taken from the old texts: the colours and bodies the Sworn Book of Honorius gives each planet’s angels and the emblems in Agrippa’s Fourth Book. The frames and seals are drawn in code. The names, hours, numbers and texts come from the sources cited.'),
 ]
 faq_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
     {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]}, ensure_ascii=False)
