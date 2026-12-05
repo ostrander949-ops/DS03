@@ -85,7 +85,7 @@ def main(src, out):
                 z.write(os.path.join(out, sub, f), f'Angel Wallpapers/{sub}/{f}')
         z.writestr('Angel Wallpapers/READ ME.txt',
                    'Angel Wallpapers · Discovery Science\n\n31 angels of the days and hours, as phone wallpapers (1290 x 2796) and desktop wallpapers (2560 x 1440).\n'
-                   'The portraits are modern devotional artwork painted for Discovery Science with an AI image generator.\n'
+                   'The portraits are modern devotional artwork made for Discovery Science from descriptions in the old texts.\n'
                    'For personal use. Please do not resell or redistribute.\n\nFind the angel of this hour: https://www.discovery-science.com/angel-of-the-hour.html\n')
     print(len(files), 'angels →', zp)
 

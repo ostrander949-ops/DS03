@@ -200,7 +200,7 @@ def guide_page(c, pw, ph):
         ('What is in the deck', 'The twenty-two trumps of the tarot, from the Fool to the World, each given to an angel. '
          'Each card is paired by its traditional attribution (an element, a planet or a sign of the zodiac) with the angel '
          'Agrippa sets over that element, planet or sign. The guidebook explains every pairing and gives a page to each card.'),
-        ('A note', 'The paintings are new devotional artwork painted for Discovery Science with an AI image generator; no historical deck is copied. '
+        ('A note', 'The paintings are new devotional artwork made for Discovery Science; no historical deck is copied. '
          'The deck is for reflection and devotion and makes no promise of any outcome.'),
     ]
     y = ph - 2.5 * inch
@@ -404,8 +404,8 @@ def build_guide(paint_jpgs, cover_png, out):
         '<b>The Heptameron</b>, attributed to Peter of Abano (printed 1559), for the angels of the days of the week.',
         '<b>The Hermetic Order of the Golden Dawn</b>, the attributions of the trumps to the Hebrew letters and to the elements, planets and signs, '
         'as published by S. L. MacGregor Mathers and A. E. Waite and later in Israel Regardie’s <i>The Golden Dawn</i> (1937–40).',
-        'The upright and reversed meanings follow common modern usage. The paintings are new devotional artwork, painted for Discovery Science '
-        'with an AI image generator; no historical deck is copied.',
+        'The upright and reversed meanings follow common modern usage. The paintings are new devotional artwork, made for Discovery Science; '
+        'no historical deck is copied.',
         'This deck and guidebook describe a tradition. They are for reflection and devotion, and make no promise of any outcome.',
     ]:
         st.append(Paragraph(p, S['body']))
