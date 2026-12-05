@@ -31,7 +31,7 @@ long_text = ''.join(re.findall(r'<p class="lead">.*?</p>', hero, re.S)).replace(
 HERO = ('<header class="hero" id="top"><div class="wrap"><div><div class="eyebrow">Angels, prayer and the old rites</div>'
         '<h1>Ancient prayer, <em>made simple.</em></h1>'
         '<p class="lead">The old books kept exact ways of calling on angels: the right hour, the name, the seal, the words and the sound. '
-        'We rebuild them from the sources so you can pray them today, in your browser or with our apps.</p>'
+        'Over years of patient reading, we have rebuilt them from the sources, so you can pray them today, in your browser or with our apps.</p>'
         '<div class="btns"><a class="btn" href="/ritual-room.html">Pray now, free</a><a class="btn ghost" href="/birth-angel.html">Find your angel</a></div>'
         '<p class="meta">Free to start · works on Mac, PC and phone · rebuilt from primary sources</p></div>'
         + art + '</div></header>')
