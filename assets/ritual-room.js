@@ -268,6 +268,7 @@
   }
   $('rr-redeem').addEventListener('click', redeem);
   $('rr-key').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); redeem(); } });
+  if (location.hash === '#hour') setTimeout(function () { setup('hour'); }, 50);
   if (O.member) Array.prototype.forEach.call(document.querySelectorAll('[data-offer="member"]'), function (a) { a.href = O.member; });
   if (O.memberYear) Array.prototype.forEach.call(document.querySelectorAll('[data-offer="memberYear"]'), function (a) { a.href = O.memberYear; });
   renderList();

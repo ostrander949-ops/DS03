@@ -5,7 +5,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', 'angel-of-the-hour.html', 'planetary-hour-now.html', 'planetary-hours.html', 'angels.html', 'seven-angels.html',
+PAGES = ['angel-of-the-hour.html', 'planetary-hour-now.html', 'planetary-hours.html', 'angels.html', 'seven-angels.html',
          'newsletter.html', 'shop.html']
 BLOCK = ('<!--ds-ba--><section style="padding:34px 0"><div class="wrap" style="max-width:860px"><a href="/birth-angel.html" '
          'style="display:flex;gap:18px;align-items:center;text-decoration:none;border:1px solid rgba(226,189,108,.4);border-radius:18px;'

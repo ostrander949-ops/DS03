@@ -5,7 +5,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', 'shop.html', 'angels.html', 'seven-angels.html', 'angel-of-the-hour.html', 'planetary-hour-now.html',
+PAGES = ['shop.html', 'angels.html', 'seven-angels.html', 'angel-of-the-hour.html', 'planetary-hour-now.html',
          'planetary-hours.html', 'birth-angel.html', 'newsletter.html']
 A = ('display:block;text-decoration:none;border:1px solid rgba(226,189,108,.4);border-radius:18px;padding:18px 22px;'
      'background:radial-gradient(ellipse at 20% 0,rgba(226,189,108,.14),transparent 70%)')
