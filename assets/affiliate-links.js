@@ -11,7 +11,7 @@
  * Keys are listed in /gifts/products.json.
  */
 window.DS_AFFILIATE = {
-  amazonTag: "",
+  amazonTag: "angeliccontac-20",
   overrides: {
     // "gaiam-zafu": "",
     // "hs-solfeggio-9": "",
