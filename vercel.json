@@ -40,5 +40,11 @@
       "destination": "/archive.html",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/eeg-headset",
+      "destination": "/eeg-headset.html"
+    }
   ]
 }

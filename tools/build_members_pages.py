@@ -154,14 +154,14 @@ rest in silence, then close with thanks. A drone tuned to the planet and soft be
 <p id="rr-done" hidden style="margin-top:20px;color:#e9cf8c">The rite is complete. Sit a moment before you return to the day.</p>
 <div class="m-card m-center" id="rr-join" style="margin-top:34px">
 <div class="k">Membership</div><h2>Every rite, as often as you like</h2>
-<div class="m-price"><div><b>$10</b><span>a month</span></div><div><b>$79</b><span>a year</span></div></div>
-<ul class="m-list"><li>All the rites: the seven angels of the week, your birth angel and the First Enochian Key, with new rites added</li>
+<div class="m-price"><div><b>$9.99</b><span>a month</span></div><div><b>$1.99</b><span>one prayer, once</span></div></div>
+<ul class="m-list"><li>Every rite in the Mystagogue Engine: 67 rites from Nineveh to Dee, timed to your sky, with your birth-angel prayer composed for you</li>
 <li>Unlimited use on your Mac, PC, iPhone, iPad or Android, in the browser, with nothing to install</li>
-<li>Cancel any time from your Gumroad receipt or library</li></ul>
-<a class="m-go" data-offer="member" href="#" rel="noopener">Join the Ritual Room</a>
-<p style="margin-top:22px">Already a member? Enter the license key from your Gumroad receipt:</p>
+<li>Cancel any time from your account</li></ul>
+<a class="m-go" href="https://pray.discovery-science.com/" rel="noopener">Begin at pray.discovery-science.com</a>
+<div hidden><p style="margin-top:22px">Already a member? Enter your license key:</p>
 <div class="m-key" style="max-width:620px;margin:10px auto 0"><input id="rr-key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off" spellcheck="false" aria-label="License key"><button class="m-go s" id="rr-redeem" type="button">Unlock</button></div>
-<div class="m-msg" id="rr-msg" aria-live="polite"></div>
+<div class="m-msg" id="rr-msg" aria-live="polite"></div></div>
 </div>
 </div>
 <div id="rr-stage" hidden>
@@ -182,7 +182,7 @@ rest in silence, then close with thanks. A drone tuned to the planet and soft be
        'angel’s name is traced as a sigil on the magic square of its planet, after Agrippa. A time of silence follows, and three bells close the rite.'),
       ('What is the sound?', 'A drone tuned to the planet, using the modern “Cosmic Octave” tones of Hans Cousto, with bells, all made live on your device. '
        'The binaural setting plays a slightly different tone in each ear, so use headphones for it.'),
-      ('How does membership work?', 'Join through Gumroad, monthly or yearly. Your receipt has a license key: enter it here once on each device. '
-       'Cancel any time from your Gumroad receipt or library.'),
+      ('How does membership work?', 'The full membership is the Mystagogue Engine at pray.discovery-science.com: $9.99 a month, or $1.99 for a single prayer. '
+       'Cancel any time from your account.'),
       ('Which rite is free?', 'The angel of this hour is free for everyone. It works out the planetary hour where you are and opens the rite of the angel who rules it.')],
      ['ritual-room.js'])

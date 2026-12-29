@@ -22,6 +22,7 @@ NAV = [  # (href, label, key)
     ('/angel-of-the-hour.html', 'Angel of the Hour', 'angelhour'),
     ('/planetary-hour-now.html', 'Planetary Hours', 'hours'),
     ('/google-play.html', 'Apps', 'play'),
+    ('/eeg-headset.html', 'EEG Headsets', 'headset'),
     ('/archive.html', 'Learn', 'archive'),
     ('/shop.html', 'Shop', 'shop'),
 ]
@@ -33,6 +34,7 @@ SECTION = {
     'angelhour': ['angel-of-the-hour.html'],
     'hours': ['planetary-hour-now.html', 'planetary-hours.html'],
     'archive': ['archive.html', 'library.html', 'entrainment.html'],
+    'headset': ['eeg-headset.html'],
     'shop': ['shop.html', 'gifts/'],
 }
 FOOTER = [
@@ -42,7 +44,7 @@ FOOTER = [
                                   ('/angels.html', 'The Angelic Hall'), ('/seven-angels.html', 'The Seven Angels')]),
     ('Apps', [('/google-play.html', 'All apps on Google Play'), ('/coming-soon.html', 'New and coming soon'),
               ('/new.html', 'Apps by tradition'), ('/catalog.html', 'The full catalogue'), ('/almanac.html', 'The Almanac'),
-              ('/neuro.html', 'Live EEG editions'), ('/obe.html', 'OBE Induction'), ('/oracle.html', 'ORACLE'),
+              ('/eeg-headset.html', 'MYSTAGOGUE ONE EEG headset'), ('/neuro.html', 'Live EEG editions'), ('/obe.html', 'OBE Induction'), ('/oracle.html', 'ORACLE'),
               ('https://apps.apple.com/us/developer/montgomery-ostrander/id6804113840', 'On the App Store')]),
     ('Learn', [('/archive.html', 'The Archive'), ('/library.html', 'Library of sources'), ('/entrainment.html', 'Research: entrainment'),
                ('/newsletter.html', 'The Sunday newsletter')]),
