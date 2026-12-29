@@ -214,7 +214,7 @@ def build(out):
         '<i>Ars Paulina</i>, the third book of the <i>Lemegeton</i>, British Library Sloane MS 3825, as edited by Joseph H. Peterson in <i>The Lesser Key of Solomon</i> (Weiser, 2001).',
         '<i>The Sworn Book of Honorius (Liber Iuratus Honorii)</i>, translated by Joseph H. Peterson (Ibis, 2016).',
         'Heinrich Cornelius Agrippa, <i>Three Books of Occult Philosophy</i> (1533; English 1651), Book II, and the <i>Fourth Book of Occult Philosophy</i> attributed to him (English 1655).',
-        'The portraits are modern devotional artwork painted for Discovery Science with an AI image generator, from descriptions drawn from these texts. '
+        'The portraits are modern devotional artwork made for Discovery Science from descriptions drawn from these texts. '
         'They do not reproduce any manuscript figure.',
         '© Discovery Science. For personal use; please do not resell or redistribute. Live tools: discovery-science.com/angel-of-the-hour and discovery-science.com/planetary-hour-now.',
     ]:

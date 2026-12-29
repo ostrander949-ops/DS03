@@ -213,7 +213,7 @@ def guide_page(c, pw, ph):
          'Draw one of the twenty-four to sit with during an hour of prayer or meditation. Find the angel ruling the present hour at '
          'discovery-science.com/angel-of-the-hour.'),
         ('A note', 'The names and offices come from the Heptameron, the Ars Paulina, the Sworn Book of Honorius and Agrippa. '
-         'The portraits are modern devotional artwork, painted for Discovery Science with an AI image generator. '
+         'The portraits are modern devotional artwork, made for Discovery Science from descriptions in the old texts. '
          'These cards are for reflection and devotion; they make no promise of any outcome.'),
     ]
     y = ph - 2.4 * inch
